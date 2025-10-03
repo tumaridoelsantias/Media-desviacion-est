@@ -24,7 +24,7 @@ Este proyecto implementa un programa en **Python** que se conecta a una base de 
 
 1. Clona este repositorio:  
    ```bash
-   git clone 
+   git clone https://github.com/tumaridoelsantias/Media-desviacion-est.git
 
  ## correr el programa 
 
